@@ -1,5 +1,5 @@
 {
-  "build_date": "20261128",
+  "build_date": "20261201",
   "components": {
     "selenium": "4.54.0",
     "vscode": "1.148.0",
@@ -9,7 +9,7 @@
     "ollama": "0.40.19",
     "opencode": "1.19.6",
     "uv": "0.13.10",
-    "claude_code": "2.1.332"
+    "claude_code": "2.1.333"
   },
   "pinned_common": {
     "matlab": "R2024b",
