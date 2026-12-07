@@ -1,9 +1,9 @@
 {
-  "build_date": "20261205",
+  "build_date": "20261207",
   "components": {
     "selenium": "4.54.0",
     "vscode": "1.149.0",
-    "code_server": "4.146.0",
+    "code_server": "4.149.0",
     "chrome": "158.0.8127.107",
     "chromedriver": "158.0.8127.107",
     "ollama": "0.40.21",
