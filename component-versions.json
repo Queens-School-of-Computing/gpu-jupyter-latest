@@ -1,13 +1,13 @@
 {
-  "build_date": "20261209",
+  "build_date": "20261210",
   "components": {
     "selenium": "4.54.0",
-    "vscode": "1.149.1",
-    "code_server": "4.149.1",
-    "chrome": "159.0.8154.59",
-    "chromedriver": "159.0.8154.59",
+    "vscode": "1.150.0",
+    "code_server": "4.150.0",
+    "chrome": "160.0.8195.19",
+    "chromedriver": "160.0.8195.19",
     "ollama": "0.40.21",
-    "opencode": "2.5.0",
+    "opencode": "2.5.1",
     "uv": "0.13.13",
     "claude_code": "2.1.337"
   },
