@@ -1,6 +1,134 @@
 {
   "entries": [
     {
+      "build_date": "20261217",
+      "timestamp": "2026-12-17T07:33:25+00:00",
+      "builds": [
+        {
+          "image": "20260313",
+          "type": "nightly",
+          "status": "success",
+          "duration_seconds": 554,
+          "tag": "queensschoolofcomputingdocker/gpu-jupyter-latest:13.0.2cudnn-2.20.0tf-matlab-ollama-claude-qsc-u24.04-20260313-nightly-20261217"
+        },
+        {
+          "image": "20260424",
+          "type": "nightly",
+          "status": "success",
+          "duration_seconds": 1224,
+          "tag": "queensschoolofcomputingdocker/gpu-jupyter-latest:13.2.1cudnn-2.20.0tf-matlab-ollama-claude-qsc-u24.04-20260424-nightly-20261217"
+        }
+      ],
+      "warnings": 8,
+      "changes": {
+        "code_server": [
+          "4.150.0",
+          "4.151.0"
+        ],
+        "ollama": [
+          "0.40.22",
+          "0.40.23"
+        ],
+        "opencode": [
+          "2.5.1",
+          "process-daemon-v0.6.1"
+        ],
+        "uv": [
+          "0.13.16",
+          "0.13.17"
+        ],
+        "claude_code": [
+          "2.1.348",
+          "2.1.351"
+        ]
+      },
+      "components": {
+        "nightly": {
+          "selenium": "4.55.0",
+          "vscode": "1.151.0",
+          "code_server": "4.151.0",
+          "chrome": "159.0.8154.107",
+          "chromedriver": "159.0.8154.107",
+          "ollama": "0.40.23",
+          "opencode": "process-daemon-v0.6.1",
+          "uv": "0.13.17",
+          "claude_code": "2.1.351"
+        },
+        "pinned_common": {
+          "matlab": "R2024b",
+          "jupyterlab_git": "0.51.3",
+          "plotly": "5.24.1",
+          "ipyleaflet": "0.19.2",
+          "ipywidgets": "8.1.5",
+          "jupyterlab_spellchecker": "0.8.4",
+          "turbovnc": "3.3"
+        },
+        "images": {
+          "20260313": {
+            "cuda": "13.0.2",
+            "ubuntu": "24.04",
+            "python": "3.12",
+            "tensorflow": "2.20.0",
+            "keras": "3.13.0",
+            "pytorch": "2.9.1",
+            "torchvision": "0.24.1",
+            "torchaudio": "2.9.1",
+            "torch_cuda_line": "cu126",
+            "tag": "queensschoolofcomputingdocker/gpu-jupyter-latest:13.0.2cudnn-2.20.0tf-matlab-ollama-claude-qsc-u24.04-20260313"
+          },
+          "20260424": {
+            "cuda": "13.2.1",
+            "ubuntu": "24.04",
+            "python": "3.12",
+            "tensorflow": "2.20.0",
+            "keras": "3.13.0",
+            "pytorch": "2.11.0",
+            "torchvision": "0.26.0",
+            "torchaudio": "2.11.0",
+            "torch_cuda_line": "cu126",
+            "tag": "queensschoolofcomputingdocker/gpu-jupyter-latest:13.2.1cudnn-2.20.0tf-matlab-ollama-claude-qsc-u24.04-20260424"
+          }
+        }
+      },
+      "base_images": [
+        "docker.io/nvidia/cuda:13.0.2-cudnn-runtime-ubuntu24.04",
+        "docker.io/nvidia/cuda:13.2.1-cudnn-runtime-ubuntu24.04"
+      ],
+      "layers": {},
+      "known_issues": [
+        {
+          "component": "claude_code",
+          "version": "2.1.351",
+          "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+          "notes": "see changelog entry (no known-issues section)"
+        },
+        {
+          "component": "code_server",
+          "version": "4.151.0",
+          "url": "https://github.com/coder/code-server/releases/tag/v4.151.0",
+          "notes": "none listed in release notes"
+        },
+        {
+          "component": "ollama",
+          "version": "0.40.23",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+          "notes": "none listed in release notes"
+        },
+        {
+          "component": "opencode",
+          "version": "process-daemon-v0.6.1",
+          "url": "https://github.com/sst/opencode/releases",
+          "notes": "release notes not found for this version"
+        },
+        {
+          "component": "uv",
+          "version": "0.13.17",
+          "url": "https://github.com/astral-sh/uv/releases/tag/0.13.17",
+          "notes": "none listed in release notes"
+        }
+      ]
+    },
+    {
       "build_date": "20261216",
       "timestamp": "2026-12-16T07:35:42+00:00",
       "builds": [
